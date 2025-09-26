@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-repo-manager"
+version = "1.0.0"
+description = "Simplified GitHub Repository Manager - Learning Project"
+authors = [{name = "Your Name", email = "your.email@example.com"}]
+requires-python = ">=3.14"
+
+# No external dependencies needed - everything is standard library!
+dependencies = []
+
+# Optional development tools
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0", 
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+github-repo-manager-simple = "github_repo_manager.main:main"
+
+# Tool-specific configurations
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.ruff]
+line-length = 88
+target-version = "py38"
+select = ["E", "F", "W", "I"]

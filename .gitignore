@@ -1,0 +1,7 @@
+#ignore vim backup and undo files
+*~
+*.un~
+.python-version
+*.db
+.venv
+*.egg-info
